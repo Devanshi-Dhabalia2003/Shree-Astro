@@ -1,0 +1,4 @@
+While Booking Pooja,
+Date, Time, address, Further query
+
+Clicking to Apply button, One pop out msg should to the user and send the mail to user

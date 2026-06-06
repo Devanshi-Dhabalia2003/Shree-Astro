@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/book-appointment/page": "/book-appointment",
+  "/my-bookings/page": "/my-bookings",
+  "/page": "/",
+  "/profile/page": "/profile",
+  "/signup/page": "/signup",
+  "/admin/bookings/page": "/admin/bookings",
+  "/admin/poojas/page": "/admin/poojas",
+  "/admin/page": "/admin",
+  "/admin/dashboard/page": "/admin/dashboard",
+  "/admin/profile/page": "/admin/profile",
+  "/admin/users/page": "/admin/users"
+}

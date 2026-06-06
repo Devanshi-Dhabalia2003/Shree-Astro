@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/middleware.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\r\nimport type { NextRequest } from 'next/server';\r\n\r\nexport function middleware(request: NextRequest) {\r\n  const token = request.cookies.get('token')?.value;\r\n  const { pathname } = request.nextUrl;\r\n\r\n  if (\r\n    (pathname.startsWith('/profile') || pathname.startsWith('/admin')) &&\r\n    !token\r\n  ) {\r\n    return NextResponse.redirect(new URL('/login', request.url));\r\n  }\r\n\r\n  return NextResponse.next();\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AAGO,SAAS,WAAW,OAAoB;IAC7C,MAAM,QAAQ,QAAQ,OAAO,CAAC,GAAG,CAAC,UAAU;IAC5C,MAAM,EAAE,QAAQ,EAAE,GAAG,QAAQ,OAAO;IAEpC,IACE,CAAC,SAAS,UAAU,CAAC,eAAe,SAAS,UAAU,CAAC,SAAS,KACjE,CAAC,OACD;QACA,OAAO,gMAAY,CAAC,QAAQ,CAAC,IAAI,IAAI,UAAU,QAAQ,GAAG;IAC5D;IAEA,OAAO,gMAAY,CAAC,IAAI;AAC1B"}}]
+}

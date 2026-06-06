@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A serene temple interior for the hero section.",
+      "imageUrl": "https://images.unsplash.com/photo-1567188466004-4d4b003f5c49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZW1wbGUlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjYzOTM2NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "temple interior"
+    },
+    {
+      "id": "puja-ceremony",
+      "description": "A traditional puja ceremony in progress.",
+      "imageUrl": "https://images.unsplash.com/photo-1545119937-b0158251fd4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoaW5kdSUyMGNlcmVtb255fGVufDB8fHx8MTc2NjQxNzI4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hindu ceremony"
+    },
+    {
+      "id": "wedding-ritual",
+      "description": "A Hindu wedding ritual with bride and groom.",
+      "imageUrl": "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8MTc2NjMzODgxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian wedding"
+    },
+    {
+      "id": "havan-kund",
+      "description": "A sacred fire (havan) for a ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1757308530438-4e2340a6475f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FjcmVkJTIwZmlyZXxlbnwwfHx8fDE3NjYzOTY4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sacred fire"
+    },
+    {
+      "id": "vehicle-puja",
+      "description": "A vehicle decorated for a Vahana Puja.",
+      "imageUrl": "https://images.unsplash.com/photo-1684244125501-e14a26e78ded?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZWNvcmF0ZWQlMjBjYXJ8ZW58MHx8fHwxNzY2NDE3MjgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "decorated car"
+    },
+    {
+      "id": "ganesha-idol",
+      "description": "An idol of Lord Ganesha being worshipped.",
+      "imageUrl": "https://images.unsplash.com/photo-1656497078432-d2f36ee7c937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnYW5lc2hhJTIwaWRvbHxlbnwwfHx8fDE3NjY0MTYwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ganesha idol"
+    },
+    {
+      "id": "diwali-lights",
+      "description": "Decorative lights and diyas for Diwali puja.",
+      "imageUrl": "https://images.unsplash.com/photo-1636132664098-423d80b80f57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaXdhbGklMjBsaWdodHN8ZW58MHx8fHwxNzY2NDE3MjgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diwali lights"
+    }
+  ]
+}
